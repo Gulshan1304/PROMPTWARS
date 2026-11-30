@@ -1,24 +1,37 @@
-# BOT
+# BOT — Government Service Intelligence
 
-BOT turns service complaints into evidence-led recurrence analysis, root-cause hypotheses, and preventive actions.
+BOT helps municipal and public service teams understand why service reports repeat. It turns complaint and incident records into transparent recurrence analysis, evidence-linked root-cause hypotheses, and preventive actions for human review.
 
-## MVP architecture
+## MVP capabilities
+
+- Import CSV or Excel service records with optional fields
+- Preview validation results and rejected rows before import
+- Categorize reports with transparent rule-based classification
+- Detect recurring reports with text similarity and category signals
+- Review recurrence patterns, locations, departments, and trends
+- Explore root-cause hypotheses with supporting examples, alternatives, and missing evidence
+- Review suggested investigations and preventive actions
+- Ask questions grounded in the selected dataset
+- Export analyzed records as CSV and print an executive summary to PDF
+
+## Architecture
 
 ```text
 React + TypeScript + Vite
-  ├── Dashboard, complaint explorer, recurring issues, hypotheses, actions, reports
-  └── REST client → FastAPI
-                       ├── ingestion and validation (CSV/XLSX)
-                       ├── rule-based categorization and recurrence analysis
-                       ├── evidence-linked cause hypotheses and recommendations
-                       └── SQLAlchemy repository → SQLite (default) / PostgreSQL
+  └── service operations dashboard → FastAPI
+       ├── ingestion and validation (CSV/XLSX)
+       ├── rule-based classification and recurrence analysis
+       ├── evidence-linked cause hypotheses and recommendations
+       └── SQLAlchemy → SQLite (default) / PostgreSQL
 ```
 
-The first release uses transparent rules and a word/bigram TF-IDF cosine baseline with complete-link grouping to avoid weak transitive matches. It runs without downloading model weights; pandas and scikit-learn are included for future analysis extensions. Cause statements are hypotheses, not verified findings. Analysis always comes from the selected dataset. The service boundaries leave room for a replaceable embedding or LLM provider later.
+The initial release uses transparent rules and word/bigram TF-IDF cosine similarity with complete-link grouping. It does not download model weights or require an external AI provider. Root causes are explicitly hypotheses, not verified findings. All counts and answers come from the selected dataset.
 
-## Windows setup
+## Windows local setup
 
 Requirements: Python 3.11+ and Node.js 20+.
+
+Backend PowerShell:
 
 ```powershell
 cd backend
@@ -29,7 +42,7 @@ Copy-Item .env.example .env
 uvicorn app.main:app --reload
 ```
 
-In another PowerShell window:
+In a second PowerShell window:
 
 ```powershell
 cd frontend
@@ -38,31 +51,34 @@ Copy-Item .env.example .env
 npm run dev
 ```
 
-Open http://localhost:5173. The frontend reads its backend base URL from `frontend/.env` (`VITE_API_URL`); the default is `http://127.0.0.1:8000/api`. The API docs are at http://localhost:8000/docs. The API seeds a clearly marked synthetic dataset on first launch. To use PostgreSQL, set `DATABASE_URL` in `backend/.env` to a SQLAlchemy URL such as `postgresql+psycopg://user:password@localhost:5432/bot` and install `psycopg[binary]`.
+Open http://localhost:5173. The API documentation is at http://localhost:8000/docs. The frontend reads `VITE_API_URL` from `frontend/.env`; its default is `http://127.0.0.1:8000/api`. The API seeds a clearly marked synthetic municipal dataset on first launch.
 
-## Upload and analysis
+For PostgreSQL, set `DATABASE_URL` in `backend/.env` to a SQLAlchemy URL such as `postgresql+psycopg://user:password@localhost:5432/bot` and install `psycopg[binary]`.
 
-Upload CSV or Excel from the dashboard. The importer accepts common aliases, infers available columns, and permits partial datasets; complaint text is the only required field. Review the parsed preview before saving. Records are analyzed in the selected dataset. CSV export is available from Reports and the complaint explorer.
+## Importing service records
 
-## Security and scope
+Upload CSV or Excel from the dashboard. The importer recognizes common column aliases and permits partial datasets. A report description is required; date, location, department, category, status, resolution, and priority are optional. Review the preview and validation summary before saving.
 
-This local MVP has no production identity provider. API endpoints are open for local development; do not expose the service publicly without adding authentication, tenant isolation, RBAC, rate limits, TLS, and deployment-specific upload controls. File type and size are constrained at ingestion. Avoid uploading sensitive personal information to a demo deployment.
+## Government deployment and data handling
+
+This repository is a local development MVP, not a production government information system. It has no sign-in or authorization. Before a department uses operational or resident data, integrate the agency identity provider, enforce role-based access, enable encryption in transit and at rest, configure retention and deletion rules, add audit logging, and complete the jurisdiction’s security and privacy reviews. Use synthetic records for demonstrations.
 
 ## Project map
 
-- `frontend/src/`: responsive app, reusable views, typed API client
+- `frontend/src/`: responsive service operations interface and typed API client
 - `backend/app/api/`: REST routes
-- `backend/app/services/`: validation, classification, recurrence, root-cause, action, and reporting logic
-- `backend/app/db/`: SQLAlchemy models and repository setup
+- `backend/app/services/`: validation, classification, recurrence, hypotheses, actions, and reporting
+- `backend/app/db/`: SQLAlchemy models and database setup
 - `backend/migrations/`: initial schema SQL
-- `backend/data/demo_complaints.csv`: fictional synthetic sample dataset
-- `backend/tests/`: focused service and API tests
+- `backend/data/demo_complaints.csv`: fictional synthetic city service data
+- `backend/tests/`: service and API tests
 
-## Run checks
+## Build and test
 
 ```powershell
-cd backend; pytest
-cd ..\frontend; npm run build
+cd frontend
+npm run build
+cd ..\backend
+pytest
 ```
-
 

@@ -9,7 +9,7 @@ from app.api.routes import router
 from app.services.validation import clean_records
 from app.services.classification import classify
 
-app = FastAPI(title="BOT API", version="0.1.0", description="Evidence-led complaint recurrence analysis")
+app = FastAPI(title="BOT Government Service Intelligence API", version="0.1.0", description="Evidence-led analysis of recurring government and municipal service reports")
 app.add_middleware(CORSMiddleware, allow_origins=[s.strip() for s in settings.api_cors_origins.split(",")], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 app.include_router(router)
 
@@ -32,3 +32,4 @@ def initialize():
                     db.add(Complaint(dataset_id=dataset.id, synthetic=True, date=date.fromisoformat(r["date"]) if r.get("date") else None, **{k: r.get(k) for k in ("complaint_id", "complaint_text", "location", "department", "category", "subcategory", "status", "resolution_text", "priority", "confidence")}))
                 db.commit()
     finally: db.close()
+
