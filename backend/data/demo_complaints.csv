@@ -1,0 +1,181 @@
+complaint_id,complaint_text,date,location,department,category,status,resolution_text,priority
+CITY-2026-0001,Residents report recurring low pressure along Oak Street,2026-10-25,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0002,Deep potholes reappeared on the northbound Market Road lane,2026-08-16,North Market,Public Works,Roads,Open,,Medium
+CITY-2026-0003,Residents report recurring low pressure along Oak Street,2026-09-20,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0004,Large pothole has returned on Market Road after the recent patch. Crew attended but the problem returned,2026-07-11,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0005,Residents report recurring low pressure along Oak Street,2026-09-24,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0006,Road surface sinking again near North Market bus stop,2026-03-12,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0007,Residents report recurring low pressure along Oak Street,2026-08-27,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,High
+CITY-2026-0008,Road surface sinking again near North Market bus stop,2026-06-17,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0009,Water supply interrupted again near Oak Street apartments,2026-07-02,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0010,Large pothole has returned on Market Road after the recent patch. Issue has affected nearby residents for weeks,2026-11-06,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0011,Residents report recurring low pressure along Oak Street. Issue has affected nearby residents for weeks,2026-06-30,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,High
+CITY-2026-0012,Road surface sinking again near North Market bus stop,2026-10-19,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0013,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-06-29,Cedar Park,Water Services,Water supply,Open,,Low
+CITY-2026-0014,Deep potholes reappeared on the northbound Market Road lane; request inspection and lasting repair,2026-11-01,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0015,Low water pressure continues on Oak Street each morning; request inspection and lasting repair,2026-05-24,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0016,Large pothole has returned on Market Road after the recent patch,2026-07-25,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0017,Low water pressure continues on Oak Street each morning,2026-08-11,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0018,Large pothole has returned on Market Road after the recent patch,2026-06-28,North Market,Public Works,Roads,Open,,High
+CITY-2026-0019,Residents report recurring low pressure along Oak Street; request inspection and lasting repair,2026-06-26,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0020,Road surface sinking again near North Market bus stop,2026-07-31,North Market,Public Works,Roads,Open,,Low
+CITY-2026-0021,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-05-31,Cedar Park,Water Services,Water supply,In progress,,Medium
+CITY-2026-0022,Deep potholes reappeared on the northbound Market Road lane. Crew attended but the problem returned,2026-05-09,North Market,Public Works,Roads,Open,,Medium
+CITY-2026-0023,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-05-02,Cedar Park,Water Services,Water supply,In progress,,Low
+CITY-2026-0024,Repeated pavement damage on Market Road creating a hazard. Crew attended but the problem returned,2026-10-11,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0025,Water supply interrupted again near Oak Street apartments. Crew attended but the problem returned,2026-10-26,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0026,Road surface sinking again near North Market bus stop,2026-03-15,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0027,Residents report recurring low pressure along Oak Street. Issue has affected nearby residents for weeks,2026-11-09,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0028,Deep potholes reappeared on the northbound Market Road lane. Crew attended but the problem returned,2026-11-08,North Market,Public Works,Roads,Open,,High
+CITY-2026-0029,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-07-31,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,High
+CITY-2026-0030,Road surface sinking again near North Market bus stop,2026-08-31,North Market,Public Works,Roads,Open,,Low
+CITY-2026-0031,Water supply interrupted again near Oak Street apartments,2026-04-08,Cedar Park,Water Services,Water supply,In progress,,High
+CITY-2026-0032,Large pothole has returned on Market Road after the recent patch,2026-06-14,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0033,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-08-30,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0034,Road surface sinking again near North Market bus stop,2026-07-31,North Market,Public Works,Roads,In progress,,High
+CITY-2026-0035,Residents report recurring low pressure along Oak Street,2026-05-23,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0036,Repeated pavement damage on Market Road creating a hazard,2026-10-09,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0037,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-09-05,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,High
+CITY-2026-0038,Large pothole has returned on Market Road after the recent patch,2026-09-10,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0039,Water supply interrupted again near Oak Street apartments,2026-06-24,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0040,Deep potholes reappeared on the northbound Market Road lane,2026-09-06,North Market,Public Works,Roads,Open,,Medium
+CITY-2026-0041,Low water pressure continues on Oak Street each morning. Crew attended but the problem returned,2026-08-06,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0042,Repeated pavement damage on Market Road creating a hazard,2026-06-09,North Market,Public Works,Roads,In progress,,Medium
+CITY-2026-0043,Low water pressure continues on Oak Street each morning,2026-03-27,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0044,Road surface sinking again near North Market bus stop,2026-10-11,North Market,Public Works,Roads,In progress,,Medium
+CITY-2026-0045,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-09-01,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0046,Large pothole has returned on Market Road after the recent patch,2026-06-17,North Market,Public Works,Roads,Open,,Low
+CITY-2026-0047,Water supply interrupted again near Oak Street apartments,2026-10-06,Cedar Park,Water Services,Water supply,In progress,,Medium
+CITY-2026-0048,Deep potholes reappeared on the northbound Market Road lane,2026-05-06,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0049,Residents report recurring low pressure along Oak Street,2026-09-20,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0050,Deep potholes reappeared on the northbound Market Road lane,2026-03-16,North Market,Public Works,Roads,In progress,,Medium
+CITY-2026-0051,Residents report recurring low pressure along Oak Street,2026-05-01,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0052,Deep potholes reappeared on the northbound Market Road lane,2026-05-14,North Market,Public Works,Roads,Open,,Medium
+CITY-2026-0053,Water supply interrupted again near Oak Street apartments,2026-07-30,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0054,Deep potholes reappeared on the northbound Market Road lane,2026-10-05,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0055,Residents report recurring low pressure along Oak Street,2026-08-27,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0056,Waste truck missed the same Old Town block for a second week,2026-08-05,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,High
+CITY-2026-0057,Drain blocked again causing waterlogging on Riverside Lane,2026-06-09,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0058,Streetlight circuit appears to fail repeatedly near Lakeview,2026-05-30,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0059,Waste truck missed the same Old Town block for a second week,2026-08-07,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0060,Drain blocked again causing waterlogging on Riverside Lane,2026-07-31,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0061,Several lamps failing again around the Lakeview park entrance; request inspection and lasting repair,2026-05-07,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,High
+CITY-2026-0062,Missed waste collection again on the Old Town east route,2026-07-30,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0063,Storm drain remains clogged at Riverside Lane junction; request inspection and lasting repair,2026-05-07,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0064,Several lamps failing again around the Lakeview park entrance,2026-04-29,Lakeview Ward,Electrical Services,Street lighting,In progress,,Medium
+CITY-2026-0065,Garbage not collected on schedule near Old Town Square,2026-03-27,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0066,Storm drain remains clogged at Riverside Lane junction,2026-11-10,Riverside,Stormwater Management,Drainage,Open,,Medium
+CITY-2026-0067,Street lights remain out along Lakeview Avenue after repair,2026-03-18,Lakeview Ward,Electrical Services,Street lighting,Open,,Low
+CITY-2026-0068,Garbage not collected on schedule near Old Town Square,2026-10-18,Old Town,Sanitation,Waste collection,In progress,,Low
+CITY-2026-0069,Drain blocked again causing waterlogging on Riverside Lane,2026-11-07,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0070,Dark section of Lakeview Avenue with multiple lights out,2026-06-22,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0071,Bins overflowing after repeated delayed pickup in Old Town,2026-05-31,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0072,Repeated flooding near Riverside School after moderate rain; request inspection and lasting repair,2026-07-13,Riverside,Stormwater Management,Drainage,Open,,Medium
+CITY-2026-0073,Dark section of Lakeview Avenue with multiple lights out,2026-11-15,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,High
+CITY-2026-0074,Missed waste collection again on the Old Town east route,2026-06-22,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0075,Drain blocked again causing waterlogging on Riverside Lane; request inspection and lasting repair,2026-08-17,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,High
+CITY-2026-0076,Street lights remain out along Lakeview Avenue after repair,2026-10-26,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0077,Missed waste collection again on the Old Town east route,2026-09-23,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0078,Repeated flooding near Riverside School after moderate rain. Crew attended but the problem returned,2026-05-28,Riverside,Stormwater Management,Drainage,In progress,,High
+CITY-2026-0079,Several lamps failing again around the Lakeview park entrance,2026-07-05,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0080,Missed waste collection again on the Old Town east route,2026-06-15,Old Town,Sanitation,Waste collection,Open,,Medium
+CITY-2026-0081,Drain blocked again causing waterlogging on Riverside Lane,2026-08-16,Riverside,Stormwater Management,Drainage,Open,,High
+CITY-2026-0082,Dark section of Lakeview Avenue with multiple lights out,2026-10-21,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0083,Garbage not collected on schedule near Old Town Square,2026-07-30,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0084,Repeated flooding near Riverside School after moderate rain,2026-06-24,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0085,Several lamps failing again around the Lakeview park entrance,2026-10-07,Lakeview Ward,Electrical Services,Street lighting,Open,,Medium
+CITY-2026-0086,Missed waste collection again on the Old Town east route,2026-07-24,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0087,Storm drain remains clogged at Riverside Lane junction,2026-09-24,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0088,Dark section of Lakeview Avenue with multiple lights out. Issue has affected nearby residents for weeks,2026-03-27,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0089,Waste truck missed the same Old Town block for a second week,2026-08-11,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0090,Repeated flooding near Riverside School after moderate rain,2026-06-02,Riverside,Stormwater Management,Drainage,In progress,,Low
+CITY-2026-0091,Street lights remain out along Lakeview Avenue after repair,2026-04-30,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0092,Missed waste collection again on the Old Town east route,2026-05-28,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0093,Water backs up each rain near the Riverside underpass,2026-03-24,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,High
+CITY-2026-0094,Dark section of Lakeview Avenue with multiple lights out. Issue has affected nearby residents for weeks,2026-07-05,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,High
+CITY-2026-0095,Bins overflowing after repeated delayed pickup in Old Town,2026-08-04,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0096,Drain blocked again causing waterlogging on Riverside Lane,2026-04-28,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0097,Streetlight circuit appears to fail repeatedly near Lakeview,2026-05-16,Lakeview Ward,Electrical Services,Street lighting,In progress,,High
+CITY-2026-0098,Missed waste collection again on the Old Town east route,2026-10-17,Old Town,Sanitation,Waste collection,Open,,Medium
+CITY-2026-0099,Storm drain remains clogged at Riverside Lane junction,2026-04-03,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0100,Dark section of Lakeview Avenue with multiple lights out,2026-03-23,Lakeview Ward,Electrical Services,Street lighting,Open,,Medium
+CITY-2026-0101,Bins overflowing after repeated delayed pickup in Old Town,2026-10-09,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0102,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-06-29,Cedar Park,Water Services,Water supply,Open,,High
+CITY-2026-0103,Missed waste collection again on the Old Town east route,2026-03-31,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0104,Low water pressure continues on Oak Street each morning; request inspection and lasting repair,2026-09-29,Cedar Park,Water Services,Water supply,Open,,High
+CITY-2026-0105,Dark section of Lakeview Avenue with multiple lights out,2026-08-17,Lakeview Ward,Electrical Services,Street lighting,Open,,Medium
+CITY-2026-0106,Residents report recurring low pressure along Oak Street,2026-04-07,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,High
+CITY-2026-0107,Several lamps failing again around the Lakeview park entrance,2026-05-04,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0108,Drain blocked again causing waterlogging on Riverside Lane,2026-04-29,Riverside,Stormwater Management,Drainage,Open,,Low
+CITY-2026-0109,Streetlight circuit appears to fail repeatedly near Lakeview,2026-06-05,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0110,Water backs up each rain near the Riverside underpass. Issue has affected nearby residents for weeks,2026-03-27,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,High
+CITY-2026-0111,Road surface sinking again near North Market bus stop,2026-10-10,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0112,Drain blocked again causing waterlogging on Riverside Lane,2026-04-25,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0113,Repeated pavement damage on Market Road creating a hazard,2026-06-18,North Market,Public Works,Roads,In progress,,Low
+CITY-2026-0114,Garbage not collected on schedule near Old Town Square,2026-07-05,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,High
+CITY-2026-0115,Deep potholes reappeared on the northbound Market Road lane,2026-10-17,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,High
+CITY-2026-0116,Missed waste collection again on the Old Town east route,2026-10-16,Old Town,Sanitation,Waste collection,In progress,,Medium
+CITY-2026-0117,Water supply interrupted again near Oak Street apartments,2026-04-21,Cedar Park,Water Services,Water supply,Open,,Medium
+CITY-2026-0118,Missed waste collection again on the Old Town east route,2026-09-01,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,High
+CITY-2026-0119,Low water pressure continues on Oak Street each morning,2026-08-02,Cedar Park,Water Services,Water supply,Open,,Low
+CITY-2026-0120,Several lamps failing again around the Lakeview park entrance; request inspection and lasting repair,2026-11-15,Lakeview Ward,Electrical Services,Street lighting,Open,,Low
+CITY-2026-0121,Low water pressure continues on Oak Street each morning,2026-05-20,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,High
+CITY-2026-0122,Street lights remain out along Lakeview Avenue after repair,2026-09-19,Lakeview Ward,Electrical Services,Street lighting,Open,,Medium
+CITY-2026-0123,Drain blocked again causing waterlogging on Riverside Lane; request inspection and lasting repair,2026-10-19,Riverside,Stormwater Management,Drainage,Open,,Medium
+CITY-2026-0124,Several lamps failing again around the Lakeview park entrance,2026-05-22,Lakeview Ward,Electrical Services,Street lighting,In progress,,Medium
+CITY-2026-0125,Water backs up each rain near the Riverside underpass,2026-05-16,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0126,Large pothole has returned on Market Road after the recent patch,2026-10-03,North Market,Public Works,Roads,Open,,High
+CITY-2026-0127,Drain blocked again causing waterlogging on Riverside Lane,2026-09-15,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0128,Repeated pavement damage on Market Road creating a hazard,2026-03-16,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0129,Waste truck missed the same Old Town block for a second week,2026-09-24,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0130,Repeated pavement damage on Market Road creating a hazard,2026-05-06,North Market,Public Works,Roads,Open,,Medium
+CITY-2026-0131,Missed waste collection again on the Old Town east route. Issue has affected nearby residents for weeks,2026-08-06,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,High
+CITY-2026-0132,Pipe leak and weak water flow near Cedar Park on Oak Street,2026-09-20,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0133,Bins overflowing after repeated delayed pickup in Old Town. Crew attended but the problem returned,2026-10-18,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,High
+CITY-2026-0134,Low water pressure continues on Oak Street each morning,2026-10-27,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0135,Several lamps failing again around the Lakeview park entrance; request inspection and lasting repair,2026-07-02,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0136,Residents report recurring low pressure along Oak Street,2026-09-24,Cedar Park,Water Services,Water supply,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0137,Several lamps failing again around the Lakeview park entrance,2026-08-12,Lakeview Ward,Electrical Services,Street lighting,Resolved,Crew inspected and completed service work,High
+CITY-2026-0138,Repeated flooding near Riverside School after moderate rain,2026-08-07,Riverside,Stormwater Management,Drainage,Open,,Medium
+CITY-2026-0139,Streetlight circuit appears to fail repeatedly near Lakeview,2026-09-21,Lakeview Ward,Electrical Services,Street lighting,In progress,,Medium
+CITY-2026-0140,Water backs up each rain near the Riverside underpass,2026-11-08,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,High
+CITY-2026-0141,Road surface sinking again near North Market bus stop. Crew attended but the problem returned,2026-04-21,North Market,Public Works,Roads,In progress,,High
+CITY-2026-0142,Drain blocked again causing waterlogging on Riverside Lane. Issue has affected nearby residents for weeks,2026-06-04,Riverside,Stormwater Management,Drainage,Resolved,Crew inspected and completed service work,High
+CITY-2026-0143,Repeated pavement damage on Market Road creating a hazard; request inspection and lasting repair,2026-04-10,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0144,Garbage not collected on schedule near Old Town Square,2026-04-06,Old Town,Sanitation,Waste collection,Open,,Medium
+CITY-2026-0145,Deep potholes reappeared on the northbound Market Road lane,2026-04-07,North Market,Public Works,Roads,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0146,Missed waste collection again on the Old Town east route; request inspection and lasting repair,2026-03-14,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0147,Low water pressure continues on Oak Street each morning. Crew attended but the problem returned,2026-10-23,Cedar Park,Water Services,Water supply,Open,,Low
+CITY-2026-0148,Garbage not collected on schedule near Old Town Square,2026-06-14,Old Town,Sanitation,Waste collection,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0149,Residents report recurring low pressure along Oak Street,2026-06-24,Cedar Park,Water Services,Water supply,Open,,High
+CITY-2026-0150,Several lamps failing again around the Lakeview park entrance,2026-05-07,Lakeview Ward,Electrical Services,Street lighting,Open,,Medium
+CITY-2026-0151,Graffiti appeared on the retaining wall beside the public library; observed on visit 1,2026-03-28,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0152,A park bench is loose near the east playground entrance; observed on visit 2,2026-05-15,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0153,Request to repaint the pedestrian crossing by the museum; observed on visit 3,2026-09-27,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0154,Traffic signal timing seems too short at the Hillcrest junction; observed on visit 4,2026-05-17,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,High
+CITY-2026-0155,A damaged sign is leaning beside the community garden; observed on visit 5,2026-05-07,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0156,Please add a public rubbish bin outside the neighborhood hall; observed on visit 6,2026-11-12,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0157,Tree branches are touching the fence along the walking path; observed on visit 7,2026-05-11,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0158,Requesting a handrail on the steps at the civic building entrance; observed on visit 8,2026-04-09,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0159,A public drinking fountain handle is difficult to turn; observed on visit 9,2026-10-14,Lakeview Ward,City Services,Other,In progress,,Medium
+CITY-2026-0160,The bus shelter information panel is faded and hard to read; observed on visit 10,2026-08-28,Lakeview Ward,City Services,Other,In progress,,Medium
+CITY-2026-0161,A loose paving stone was noticed by the west station plaza; observed on visit 11,2026-09-11,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0162,Please inspect the playground gate latch at the small park; observed on visit 12,2026-10-08,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0163,Paint is peeling on the community center exterior wall; observed on visit 13,2026-09-17,Lakeview Ward,City Services,Other,Open,,High
+CITY-2026-0164,A bicycle rack would help visitors at the neighborhood clinic; observed on visit 14,2026-05-23,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0165,The public notice board glass is cracked near the square; observed on visit 15,2026-05-19,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0166,Request to trim shrubs that obscure the wayfinding sign; observed on visit 16,2026-05-19,Lakeview Ward,City Services,Other,In progress,,High
+CITY-2026-0167,A fallen branch was cleared from the walking path this morning; observed on visit 17,2026-10-26,Lakeview Ward,City Services,Other,Open,,Low
+CITY-2026-0168,The handwashing tap outside the sports pavilion is stiff; observed on visit 18,2026-06-05,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0169,Please review the crossing markings by the district market; observed on visit 19,2026-10-17,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0170,A loose fence panel was seen near the community garden; observed on visit 20,2026-09-05,Lakeview Ward,City Services,Other,In progress,,High
+CITY-2026-0171,The map display at the visitor kiosk needs a replacement sheet; observed on visit 21,2026-04-22,Lakeview Ward,City Services,Other,In progress,,High
+CITY-2026-0172,Request a second picnic table near the hillcrest overlook; observed on visit 22,2026-05-11,Lakeview Ward,City Services,Other,Open,,Medium
+CITY-2026-0173,A tactile paving tile is missing beside the civic auditorium; observed on visit 23,2026-08-15,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0174,Please clean paint marks from the stone wall at the arts plaza; observed on visit 24,2026-09-18,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0175,The public phone charging point at the station is not labeled; observed on visit 25,2026-08-17,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Low
+CITY-2026-0176,A tree guard is bent beside the east gardens footpath; observed on visit 26,2026-09-08,Lakeview Ward,City Services,Other,In progress,,Low
+CITY-2026-0177,The drinking fountain basin has leaves after yesterday's wind; observed on visit 27,2026-10-17,Lakeview Ward,City Services,Other,In progress,,Medium
+CITY-2026-0178,Request for a mirror at the blind exit of the parking ramp; observed on visit 28,2026-08-17,Lakeview Ward,City Services,Other,Open,,Medium
+CITY-2026-0179,A wayfinding arrow sticker is missing at the west station entrance; observed on visit 29,2026-10-14,Lakeview Ward,City Services,Other,Resolved,Crew inspected and completed service work,Medium
+CITY-2026-0180,The community notice case needs a fresh weather seal; observed on visit 30,2026-11-13,Lakeview Ward,City Services,Other,Open,,High
